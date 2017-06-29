@@ -23,4 +23,7 @@ Hier besteht die Möglichkeit zwischen 4 Layouts für diese Angebote auszusuchen
 4+4 => es werden in zwei Zeilen jeweils 4 Angebote angezeigt  
 3+1 => es werden in einer gemeinsamen Zeile 3 "Frisch eingetroffen" und 1 "Angebot der Woche" angezeigt  
 2+2 => es werden in einer gemeinsamen Zeile 2"Frisch eingetroffen" und 2 "Angebote der Woche" angezeigt  
-1+3 => es werden in einer gemeinsamen Zeile 1 "Frisch eingetroffen" und 3 "Angebote der Woche" angezeigt  
+1+3 => es werden in einer gemeinsamen Zeile 1 "Frisch eingetroffen" und 3 "Angebote der Woche" angezeigt 
+
+# Topseller
+Hier kann sich das Layout automatisch an bis zu 4 Produkte anpassen. Werden der Aktion mehr als  Produkte zugewiesen, sieht es blöd aus.
