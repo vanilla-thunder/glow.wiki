@@ -1,6 +1,3 @@
-# Banner
-Die Banner werden wie gewohnt im OXID Backend gepflegt. Gibt es nur 1 oder 2 Banner, so werden diese wie einfache Banner untereinander angezeigt. Bei > 2 Bannern wird der Slider aktiviert. Grundlegende Einstellungen des Sliders können in den Theme-Einstellungen von Glow im Dropdown-Bereich "Startseite" getroffen werden.
-
 # Willkommenstext
 Dieser wird über die CMS Seite "oxstartwelcome" gesteuert. Für einen weißen Hintergrund benötigt Ihr ein ``<div class="content"> .... </div>``, für Schatten die Klasse "``shadow``" und um den Abstand links und rechts wegzumachen - die Klasse "``banner``".  
 Das ist Inhalt der CMS Seite im Demoshop:
@@ -12,8 +9,15 @@ Das ist Inhalt der CMS Seite im Demoshop:
   </div>
 </div>
 ````
+## Banner
+**Bildbreite: 1300px**  
+Die Banner werden wie gewohnt im OXID Backend gepflegt. Gibt es nur 1 oder 2 Banner, so werden diese wie einfache Banner untereinander angezeigt. Bei > 2 Bannern wird der Slider aktiviert. Grundlegende Einstellungen des Sliders können in den Theme-Einstellungen von Glow im Dropdown-Bereich "Startseite" getroffen werden.
 
-# Aktive Kategorie beim Start
+## Promotions
+**Bildbreite: 650px**  
+Es werden 3 Promotions nebeneinander angezeigt, diese können im Admin unter "Kundeninformation -> Aktionen verwalten" angelegt werden. Um ein Bild hinterlegen oder Produkt zuweisen zu können, wird das Modul "bla-extended-actions" benötigt, ansonsten verfügen Promotionen nur über einen Freitext.
+
+## Aktive Kategorie beim Start
 Admin -> Stammdaten -> Grundeinstellungen -> Reiter "Einstellungen" -> Aufklapp-Bereich "Shop Frontend"  
 Hier kann man der Startseite eine Kategorie zuweisen.  
 Wurde eine Kategorie zugewiesen, erscheinen unter dem Willkommenstext das Thumbnail der Kategorie (falls vorhanden) und Langtext-Beschreibung (ebenfalls, falls vorhanden). Hierüber können zusätzliche Inhalte auf der Startseite angezeigt werden. Hier sind der weiße Hintergrund und Schatten bereits vorprogrammiert.
