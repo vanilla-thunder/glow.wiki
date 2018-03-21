@@ -15,10 +15,18 @@ Höhe des Sliders / der Banner wird durch die Höhe der Bilder bestimmt
   
   Die Bilder sollten in jedem Fall 750px breit sein (für mobile Ansicht)
 
+- ### Aktionen: Frisch eingetroffen + Top of the Shop
+  Es werden 4 Stück pro Reihe angezeigt, 
+  die Bilder kommen aus Produkt-Thumbnails.
+
 # Kategorien
-Kategorienbild sollte ebenfalls 1300px breit sein.  
-Thumbnail
-Icon
+- **Hauptbild** ( wird in voller Breite unter dem Header angezeigt )  
+  Breite 1300px  
+  Höhe egal.  
+- **Icon** wird im Kategorienmenü statt dem Namen angezeigt  
+  Breite 400px  
+  Höhe 50px
+- **Thumbnail** wird in der Übersicht der Unterkategorien angezeigt.
 
 # Produkte
 Rohe Produktbilder sollten am besten 1500px breit sein und Seitenverhältnisse von 1:1 (quadratisch) oder 4:3 haben.  
